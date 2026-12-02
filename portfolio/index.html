@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio pribadi siswa XI RPL dan Web Developer.">
+  <title>Portfolio | Nama Siswa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar" id="home">
+    <a class="logo" href="#home">Nama<span>.</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HEADER / PROFIL -->
+    <section class="hero" id="about">
+      <div class="profile-placeholder" aria-label="Tempat foto profil">
+        <!-- Ganti bagian ini dengan <img src="foto-saya.jpg" alt="Foto Nama Siswa"> -->
+        <span>AP</span>
+      </div>
+      <p class="eyebrow">HALO, SELAMAT DATANG DI WEBSITE SAYA</p>
+      <h1>Halo, Saya <span>Arif</span></h1>
+      <h2>Siswa XI RPL <i>·</i> Web Developer</h2>
+      <p class="hero-description">
+        Saya sedang belajar membuat website dan mengembangkan kemampuan
+        di bidang teknologi.
+      </p>
+      <a class="primary-button" href="#portfolio">Lihat Portfolio <span>↘</span></a>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section class="portfolio-section" id="portfolio">
+      <div class="section-heading">
+        <p class="eyebrow">HASIL KARYA</p>
+        <h2>Portfolio Saya</h2>
+        <p>Beberapa proyek yang pernah saya buat.</p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-image project-one"><span>🌐</span></div>
+          <div class="project-info">
+            <p class="project-type">WEB DESIGN</p>
+            <h3>Website Sekolah</h3>
+            <p>Website sederhana yang menampilkan informasi dan profil sekolah.</p>
+            <a href="#contact" class="project-link">Lihat detail <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-image project-two"><span>💻</span></div>
+          <div class="project-info">
+            <p class="project-type">WEB DEVELOPMENT</p>
+            <h3>Website Portfolio</h3>
+            <p>Website pribadi untuk memperkenalkan diri dan menampilkan karya.</p>
+            <a href="#contact" class="project-link">Lihat detail <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-image project-three"><span>📱</span></div>
+          <div class="project-info">
+            <p class="project-type">JAVASCRIPT</p>
+            <h3>Aplikasi sederhana</h3>
+            <p>Proyek latihan JavaScript dengan fitur interaktif sederhana.</p>
+            <a href="#contact" class="project-link">Lihat detail <span>↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-section" id="contact">
+      <div class="section-heading">
+        <p class="eyebrow">JANGAN RAGU MENYAPA</p>
+        <h2>Hubungi Saya</h2>
+        <p>Kamu bisa menemukan atau menghubungi saya melalui tautan berikut.</p>
+      </div>
+      <div class="social-links">
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
+          <span class="social-icon">GH</span> GitHub <span class="external">↗</span>
+        </a>
+        <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer">
+          <span class="social-icon">IG</span> Instagram <span class="external">↗</span>
+        </a>
+        <a href="mailto:emailkamu@example.com">
+          <span class="social-icon">✉</span> Email <span class="external">↗</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© <span id="year"></span> Nama Siswa</p>
+    <p>SMK Darussalam Makassar <span class="footer-dot">·</span> Dibuat dengan HTML, CSS & JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
